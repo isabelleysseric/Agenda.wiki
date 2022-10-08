@@ -1,5 +1,3 @@
-Welcome to the Agenda wiki!
-
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Agenda">Agenda</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Agenda/wiki">Agenda</a> (Wiki)<br/>
@@ -11,4 +9,21 @@ Welcome to the Agenda wiki!
 <br/>
 
 
+Welcome to the Agenda wiki!
+<br/>
+<br/>
+
+
+## Introduction
+<br/>
+<br/>
+
+## Conclusion
+<br/>
+<br/>
+
+
+## References
+<br/>
+<br/>
 
